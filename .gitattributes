@@ -1,0 +1,6 @@
+# The reference checksums include original line endings.
+* -text
+*.bin binary
+*.csv linguist-generated=true
+*.txt linguist-generated=true
+*.json linguist-generated=true

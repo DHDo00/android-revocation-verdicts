@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.sec27.urilab.owner">
+  <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+  <permission android:name="org.sec27.urilab.CONTROL" android:protectionLevel="signature"/>
+  <queries><package android:name="org.sec27.urilab.client"/></queries>
+  <application android:allowBackup="false" android:label="SEC27 URI test owner">
+    <provider android:name=".Files" android:authorities="org.sec27.urilab.files"
+      android:exported="false" android:grantUriPermissions="true"/>
+    <service android:name=".Control" android:exported="true" android:permission="org.sec27.urilab.CONTROL"/>
+  </application>
+</manifest>

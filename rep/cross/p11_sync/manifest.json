@@ -1,0 +1,37 @@
+{
+  "phase": "sync",
+  "apk": {
+    "owner": "9eadbdd68d3887a6528140f81bc10e3096a675c87430996842e922f7e6fcdabb",
+    "client": "f4ed917ab39cea59c951aa37d99355935171b68545e552b51848590e5d8f73f3"
+  },
+  "hashes": {
+    "build.sh": "b9f124d695bcce6486558117b5d3995d169c03fcbc9abebd4cda636eff6d009a",
+    "collect.py": "dcf551acbf252ea5be6cad7ab9788a36a6746db4d81a790b19479e77dbef17a1",
+    "PROTOCOL.md": "dfec986c169544ff636ae74b8ee15290af1e7fb085c6665f137aa5db2bfb8ecf",
+    "src/Control.java": "aa20825f79fc64fdabe7b23b3d701d8f5c45c74b7978129dfd9b7b5921287aeb",
+    "src/Files.java": "492bf670d4d3b927512014379a8a6a9bcae74e940c297f54bb89fe52b647a38d",
+    "src/Run.java": "406102d8ad1ab9c544af73c11114ea11fb5e5debc08903b281ca353d0b22e07a",
+    "src/client.xml": "bb57764d3b390dc74966f7af8c49b1f66bb1ae7f204c86ccdb8889d0a81d630d",
+    "src/owner.xml": "7dbd9c1d0c342cd909db31c957cd69e6c2b12bc15613d7760801f9f9d09441f8"
+  },
+  "extension": {
+    "cross/PROTOCOL.md": "47dcd51056aa80a255d2d8a909e1d338e8d89349342bb3102ff3e3b191f4a639",
+    "cross/collect.py": "e81dd41d3710fb4012bdbbfb4505102adc1d1fe267aaf3fba95bbf5c56df5360",
+    "paired/testlab/collect.py": "c88eed86799dedc6dce905d2b807d4f150dc5f9e6675d5e4122fc29fe700fba6",
+    "p11/collect.py": "8f5c27b457462cde462d73291b05d0eaa6e8d48581c4efc382b734fb61e050a6"
+  },
+  "original_sha256": "dbbaca89f174d8927c7752de1828bdbb1947dd4a912fd30071dcabb99afccad3",
+  "start": 0,
+  "device": {
+    "ro.product.device": "cubs",
+    "ro.product.model": "Pixel 11",
+    "ro.build.version.release": "17",
+    "ro.build.version.sdk": "37",
+    "ro.build.type": "user",
+    "ro.product.cpu.abi": "arm64-v8a",
+    "sys.boot_completed": "1",
+    "selinux": "Enforcing"
+  },
+  "time_unit": "us since capture start",
+  "collection_build_sha256": "8074acd69abb6b0b7633362fcf5488effa01bc51f4ac42440b0803db6032286e"
+}

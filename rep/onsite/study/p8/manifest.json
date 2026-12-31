@@ -1,0 +1,32 @@
+{
+  "stage": "study",
+  "site": "p8",
+  "start": 0,
+  "device": {
+    "ro.product.vendor.device": "shiba",
+    "ro.product.vendor.model": "Pixel 8",
+    "ro.build.version.release": "16",
+    "ro.build.type": "userdebug",
+    "ro.build.version.sdk": "36",
+    "sys.boot_completed": "1",
+    "selinux": "Enforcing",
+    "user": "0"
+  },
+  "apk": {
+    "owner": "476e50721ac84dae50a0d635d502197d718d76836a86ac35fa8821cf074351e9",
+    "client": "01879dc044d3563688842ae12a0a1c0d8cb276a38e672473c1316a0157d8e8aa"
+  },
+  "source": {
+    "build.sh": "378a7d860518bf570433c8a1f883936e1a6cbf553233fa2b4761a32a321d432e",
+    "PLAN.md": "e8c09c4fd28526460c0442969323f9da810e579020a99715f0976ba9a2d8fe40",
+    "collect.py": "adae844c2ab1fc42e29821e9cfa617aa71ecc2acdc63eb3b4a5c3a63d4b14033",
+    "src/Control.java": "fd84598a05c1097d4a9e7b324398766a4d1f96bd29c5e846f5875621ba22cfe8",
+    "src/Files.java": "eefef1d01fba269aa60e5f83c62b4fc0003e264eed54d263cf36ec6e815c7fa5",
+    "src/Marker.java": "c09ac27ec27a79a0d15ab035062b5b20543c9496651e479990a567dae18cf77c",
+    "src/Run.java": "9d55cb32d4638675975437eba673714a6a0feb49e2037e736899e0355a52d953",
+    "src/client.xml": "65cd23f49d76086250ecf299a5191423fa5277cbd5e530c5b6989aa526a86752",
+    "src/owner.xml": "ce397bde44522b52e360712b6b459faa0fcc6e09b1445250ad9482dc1377a06e"
+  },
+  "time_unit": "us since capture start",
+  "collection_build_sha256": "52641ad1646a7d4c1f5c1d41ca1b1ac366f0a24aa281a1f9a1858890957f032f"
+}

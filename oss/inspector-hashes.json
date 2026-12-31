@@ -1,0 +1,5 @@
+{
+  "platform_testing/libraries/compatibility-common-util/src/com/android/compatibility/common/util/LogcatInspector.java": "b5aeec722eaed9dc12ab1e52e3da2ed465d656c2db7d2cda83fd0cd24f7fe634",
+  "platform_testing/libraries/compatibility-common-util/src/com/android/compatibility/common/util/StreamUtil.java": "c0b3d7920c45fb0b8dccfd2f8bb8ee742075775e9ffd7ba9982b27331a939585",
+  "tools/tradefederation/prebuilts/filegroups/tradefed/tradefed.jar": "55f4f5e8f60ad7045ff0a6bb93e47d48c4638941d94d9249af5b58601bcf9a03"
+}

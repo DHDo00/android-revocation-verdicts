@@ -1,0 +1,44 @@
+{
+  "installed": {
+    "owner": "package:org.sec27.duet.owner uid:25001",
+    "client": "package:org.sec27.duet.client uid:25002"
+  },
+  "removed": {
+    "client": "Success",
+    "owner": "Success"
+  },
+  "runs": [
+    {
+      "phase": "overlap",
+      "session": 0,
+      "token": "a00000000000000c",
+      "start": 3464892,
+      "finish": 5779232
+    },
+    {
+      "phase": "cost",
+      "session": 0,
+      "token": "a00000000000000d",
+      "start": 7173730,
+      "finish": 11046638
+    }
+  ],
+  "end": 12602266,
+  "remaining": "",
+  "files": {
+    "cost/checks0.csv": "a1a8cd1dc19cfc4007c995fd53096542564a449a300f9f0837b87ae1d553fae4",
+    "cost/instrument0.txt": "905ec5fe827e869c6384635472422b487a36e42c3494c199c65d19818f40eb33",
+    "cost/ledger0.bin": "4f93cbd612f02004220a9578cd4d90f3bc8afc25e4aeda493b19878bde9f514e",
+    "cost/log0.txt": "54877b517d6f3081ddb7796a686a0cbf1081b158d9830a4f9dba0b31b91726af",
+    "cost/requests0.csv": "9868ba31ea39d650037bb08013ac39783ae75ebf8395fa3e1c92e22de463f2bd",
+    "cost/timing0.csv": "7531214a507330883ff01fed2f873c9c2b0025b47c18018fd3b54b823139334d",
+    "manifest.json": "8fca27112b769210285202b837b1254adfb4f1cd5aaa76b9d0d308aa74f9c1c2",
+    "overlap/appops0.csv": "3b759fa501c8f52977e7ca41af6d56b9ccccbf034411fcb89cd2836003506da9",
+    "overlap/checks0.csv": "23e9e0cbbb2465c92836874ed543fc0a2cae1cd13e9a1f891f5527a9b026e0ae",
+    "overlap/instrument0.txt": "58e30f53162f5d9003752a023a9c76c537bc813eb244146aa4ff9e8a7899bd62",
+    "overlap/log0.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "overlap/observers0.csv": "96924b3006277b9679f3da938ea50f150bb9a66a3c6593c26ec9d2d89917d1d8",
+    "overlap/requests0.csv": "a752e3221a94be88c47d8ff8c3f76459669de7635804fad139ef2273a4a4cb5b",
+    "overlap/timing0.csv": "f82ee314fe2b6f58eca2e76a8bc70b6ff4165a5204e9f87df6825702a6873b1a"
+  }
+}

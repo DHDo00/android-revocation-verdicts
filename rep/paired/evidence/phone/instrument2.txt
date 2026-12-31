@@ -1,0 +1,2 @@
+INSTRUMENTATION_RESULT: receipt=session=2 cycles=144 opens=672
+INSTRUMENTATION_CODE: -1

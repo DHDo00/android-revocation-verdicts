@@ -1,0 +1,9 @@
+{
+  "cross/PROTOCOL.md": "47dcd51056aa80a255d2d8a909e1d338e8d89349342bb3102ff3e3b191f4a639",
+  "cross/collect.py": "e81dd41d3710fb4012bdbbfb4505102adc1d1fe267aaf3fba95bbf5c56df5360",
+  "p11/PROTOCOL.md": "92d9778cbd31a6dde886133b77bd45e6b3288d6e25d874efb33f7cc4f9b3d408",
+  "p11/collect.py": "8f5c27b457462cde462d73291b05d0eaa6e8d48581c4efc382b734fb61e050a6",
+  "paired/testlab/collect.py": "c88eed86799dedc6dce905d2b807d4f150dc5f9e6675d5e4122fc29fe700fba6",
+  "pixel/PROTOCOL.md": "dfec986c169544ff636ae74b8ee15290af1e7fb085c6665f137aa5db2bfb8ecf",
+  "pixel/collect.py": "dcf551acbf252ea5be6cad7ab9788a36a6746db4d81a790b19479e77dbef17a1"
+}

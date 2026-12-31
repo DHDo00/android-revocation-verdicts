@@ -1,0 +1,28 @@
+{
+  "start": 0,
+  "device": {
+    "ro.product.vendor.device": "vsoc_x86_64_only",
+    "ro.product.vendor.model": "Cuttlefish x86_64 phone 64-bit only",
+    "ro.build.version.release": "16",
+    "ro.build.type": "eng",
+    "ro.product.cpu.abi": "x86_64",
+    "sys.boot_completed": "1",
+    "selinux": "Enforcing"
+  },
+  "hashes": {
+    "build.sh": "b9f124d695bcce6486558117b5d3995d169c03fcbc9abebd4cda636eff6d009a",
+    "collect.py": "c88eed86799dedc6dce905d2b807d4f150dc5f9e6675d5e4122fc29fe700fba6",
+    "PROTOCOL.md": "a3eb420f14de9abd972fc4c00ea5870dad0705f3aca3c3dd0fcfc671f36cc689",
+    "src/Control.java": "aa20825f79fc64fdabe7b23b3d701d8f5c45c74b7978129dfd9b7b5921287aeb",
+    "src/Files.java": "492bf670d4d3b927512014379a8a6a9bcae74e940c297f54bb89fe52b647a38d",
+    "src/Run.java": "bec11147b5053727f86ee90695324b10381fd712615b622bdca415862b0df0c7",
+    "src/client.xml": "bb57764d3b390dc74966f7af8c49b1f66bb1ae7f204c86ccdb8889d0a81d630d",
+    "src/owner.xml": "7dbd9c1d0c342cd909db31c957cd69e6c2b12bc15613d7760801f9f9d09441f8"
+  },
+  "apk": {
+    "owner": "bd2b3f5a860789f0e9375931e391302150e2b6a8bc87e744b446ebe8fe123012",
+    "client": "51b069e8e0640afe868aec2ade3f05be836380a62caf4f747d821d152f9b8490"
+  },
+  "time_unit": "us since capture start",
+  "collection_build_sha256": "8074acd69abb6b0b7633362fcf5488effa01bc51f4ac42440b0803db6032286e"
+}

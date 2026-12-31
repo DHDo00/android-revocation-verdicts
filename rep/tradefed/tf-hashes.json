@@ -1,0 +1,11 @@
+{
+  "tools/tradefederation/core/src/com/android/tradefed/util/GenericLogcatEventParser.java": "e7baf1262d60b5cc2de090e4b0ae593bbc4ce84de759b9862f356cdb4b0b20ef",
+  "tools/tradefederation/core/src/com/android/tradefed/util/LogcatEventParser.java": "6d7d389e489617cdf6e97e46fe95bb428b504a20b761a0801bc4d78d3e0328f3",
+  "tools/tradefederation/core/src/com/android/tradefed/util/LogcatEventType.java": "83f9f59ec5551f600811ff3572e7223a245083bf2cf5a5e4b0ac3edcf8d619da",
+  "tools/tradefederation/core/src/com/android/tradefed/util/FixedByteArrayOutputStream.java": "6c8c129a94095094b93ca8f105f98b6c46bd7cdd0ab0fb691319214d4c05a141",
+  "tools/tradefederation/core/javatests/com/android/tradefed/util/LogcatEventParserTest.java": "a20585aa375262396cd065025e753af848f9e09b7e21cab03867f8b840e3c58e",
+  "tools/tradefederation/core/javatests/com/android/tradefed/util/FixedByteArrayOutputStreamTest.java": "117bd580c8f792f8e8e96586e6ddf2fcc1e9af9943732ed4e0fc0c03e01bc920",
+  "tools/tradefederation/prebuilts/filegroups/tradefed/tradefed.jar": "55f4f5e8f60ad7045ff0a6bb93e47d48c4638941d94d9249af5b58601bcf9a03",
+  "tools/tradefederation/prebuilts/filegroups/tradefed/loganalysis.jar": "1bdd3d043bf4a2ef271fcff26cd82affff04602f5c036fb874f2d5542f9ebb07",
+  "tools/tradefederation/prebuilts/filegroups/tradefed/tradefed-tests.jar": "9c447dabd05c13e02ebf2f3b98817f5de3be1021d435afcfd724eaed913cc9b9"
+}

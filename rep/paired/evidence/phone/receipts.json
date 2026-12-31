@@ -1,0 +1,53 @@
+{
+  "installed": {
+    "owner": [
+      "bd2b3f5a860789f0e9375931e391302150e2b6a8bc87e744b446ebe8fe123012",
+      "package:org.sec27.urilab.owner uid:25001"
+    ],
+    "client": [
+      "51b069e8e0640afe868aec2ade3f05be836380a62caf4f747d821d152f9b8490",
+      "package:org.sec27.urilab.client uid:25002"
+    ]
+  },
+  "removed": {
+    "client": "Success",
+    "owner": "Success"
+  },
+  "sessions": [
+    [
+      3831159,
+      11432337,
+      "INSTRUMENTATION_RESULT: receipt=session=1 cycles=144 opens=672\nINSTRUMENTATION_CODE: -1",
+      "a000000000000001"
+    ],
+    [
+      12398393,
+      19709040,
+      "INSTRUMENTATION_RESULT: receipt=session=2 cycles=144 opens=672\nINSTRUMENTATION_CODE: -1",
+      "a000000000000002"
+    ],
+    [
+      20722012,
+      28066622,
+      "INSTRUMENTATION_RESULT: receipt=session=3 cycles=144 opens=672\nINSTRUMENTATION_CODE: -1",
+      "a000000000000003"
+    ]
+  ],
+  "remaining": "",
+  "end": 29901773,
+  "files": {
+    "checks1.csv": "c93c9850c8aeb6c507a2349a03c3a0c1ac77780da59443771e96bae249b659e5",
+    "checks2.csv": "0b006c6884ee85240d9693a6158abe326f991955e1c3247619346fc93aa9c50d",
+    "checks3.csv": "861ef42def63a1af964d184e38d40b9b3934e6d3c5e7d2b58cb9ba5e985a38c6",
+    "instrument1.txt": "fff16f364252ae4e289b085ed81ae1365de9df11e6cb5ec9a76166d73050d021",
+    "instrument2.txt": "3b2bd6c86dfb3d2bb1ca69518ddd145f07339c80eeecf5f5c4cc0b1e4c5ce67d",
+    "instrument3.txt": "f6533f535ee32abbd1b0ac98ff68158d45deeda8eca4d675613b4096a391e456",
+    "logcat1.txt": "7cba680a8b46f3bf3e8e333cc7e2a7262bc705d35c230115327b96ed664dfb0b",
+    "logcat2.txt": "157514a2474233b28a5c21a6a2dbefc6a5a676447fae934452aae02a0809e0cb",
+    "logcat3.txt": "5948bd095298225f3588369cabc6b9131bccee8f4033c852bd84b45c5c40bb6f",
+    "manifest.json": "27dcec56196e51d4387df2b6bc6651c0a2897a2a0dba9a554509458c8d12e474",
+    "requests1.csv": "a9762349fd973560ad204ef8e91ba541d13ee939da5fa30b89d07b12c97a04b9",
+    "requests2.csv": "845fe2a0a9880b28f6afad285b3cc2839023497b406fffc14facc0d98d085b68",
+    "requests3.csv": "e2798ad29a41c4f2d92d1a4c848c4d228e65cdf5bcac2fb6af9685da7c50d229"
+  }
+}

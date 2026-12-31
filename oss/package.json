@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "appium-adb": "17.3.3"
+  },
+  "name": "sec27-oss-pilot",
+  "private": true
+}

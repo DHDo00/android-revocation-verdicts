@@ -1,0 +1,2 @@
+INSTRUMENTATION_RESULT: receipt=session=1 cycles=126 tickets=950 ends=950
+INSTRUMENTATION_CODE: -1

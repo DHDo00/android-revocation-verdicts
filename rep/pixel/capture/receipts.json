@@ -1,0 +1,47 @@
+{
+  "installed": {
+    "owner": [
+      "9eadbdd68d3887a6528140f81bc10e3096a675c87430996842e922f7e6fcdabb",
+      "package:org.sec27.urilab.owner uid:25001"
+    ],
+    "client": [
+      "f4ed917ab39cea59c951aa37d99355935171b68545e552b51848590e5d8f73f3",
+      "package:org.sec27.urilab.client uid:25002"
+    ]
+  },
+  "removed": {
+    "client": "Success",
+    "owner": "Success"
+  },
+  "sessions": [
+    [
+      3886374,
+      9194575,
+      "INSTRUMENTATION_RESULT: receipt=session=1 cycles=126 tickets=950 ends=950\nINSTRUMENTATION_CODE: -1"
+    ],
+    [
+      10122568,
+      15536243,
+      "INSTRUMENTATION_RESULT: receipt=session=2 cycles=126 tickets=950 ends=950\nINSTRUMENTATION_CODE: -1"
+    ],
+    [
+      16500577,
+      21922775,
+      "INSTRUMENTATION_RESULT: receipt=session=3 cycles=126 tickets=950 ends=950\nINSTRUMENTATION_CODE: -1"
+    ]
+  ],
+  "remaining": "",
+  "end": 23573633,
+  "files": {
+    "checks1.csv": "16853b2499ae50b907876970da41cf168656f7d861111826ddd3faf300b6e501",
+    "checks2.csv": "fd3fde37bb267a10f6398f69e50b4abe9c8ded3bafba4d291de5bcb933b3ca44",
+    "checks3.csv": "d33b21ba03a84b28319d89ac9e8424b4e27ca24979413739eec36dc2a9771696",
+    "instrument1.txt": "7c2901e1bf9841baf57531adeef1938e3d603bebd699ae017b3137e117423ab7",
+    "instrument2.txt": "24f4b37f9609fed1ed734dddad649abcbb029cb4b6f6e3ddf5676d7de343535e",
+    "instrument3.txt": "90202fbc623b99421144be54c57c8d2264eb28fff16046ff5606afd4b2417ee8",
+    "manifest.json": "dbbaca89f174d8927c7752de1828bdbb1947dd4a912fd30071dcabb99afccad3",
+    "requests1.csv": "389fbb8cee76ceaad47933e9ee809a11d5fb8cb36f65efb7a707e9ebea6eb1f6",
+    "requests2.csv": "c3717ba4c26fe8579caedd9c63eac1c0ebf6dcd6b0eef307c86f93d25c4c0ed2",
+    "requests3.csv": "927ec722f9bcb0928af195e1d859e5888819c32dbcdb913788ab09622d14a414"
+  }
+}

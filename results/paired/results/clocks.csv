@@ -1,0 +1,13 @@
+site,channel,view,first_ties,start_ties,unique,decisive,one_loss
+phone,E,app,0,0,432,432,1584
+phone,E,header,0,0,432,432,1584
+phone,A,app,0,0,432,432,1584
+phone,A,header,0,0,432,432,1584
+phone,B,app,0,0,0,216,0
+phone,B,header,246,0,0,216,0
+virtual,E,app,0,0,432,432,1584
+virtual,E,header,0,0,428,430,1578
+virtual,A,app,0,0,429,430,1577
+virtual,A,header,1,0,402,415,1482
+virtual,B,app,0,0,0,216,0
+virtual,B,header,360,0,0,216,0

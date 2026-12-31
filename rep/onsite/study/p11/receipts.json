@@ -1,0 +1,98 @@
+{
+  "installed": {
+    "owner": "package:org.sec27.duet.owner uid:25001",
+    "client": "package:org.sec27.duet.client uid:25002"
+  },
+  "removed": {
+    "client": "Success",
+    "owner": "Success"
+  },
+  "runs": [
+    {
+      "phase": "overlap",
+      "session": 1,
+      "token": "a000000000000014",
+      "start": 3554351,
+      "finish": 8896377
+    },
+    {
+      "phase": "overlap",
+      "session": 2,
+      "token": "a000000000000015",
+      "start": 10310975,
+      "finish": 15848697
+    },
+    {
+      "phase": "overlap",
+      "session": 3,
+      "token": "a000000000000016",
+      "start": 17247349,
+      "finish": 22481795
+    },
+    {
+      "phase": "cost",
+      "session": 1,
+      "token": "a000000000000017",
+      "start": 23805070,
+      "finish": 42971177
+    },
+    {
+      "phase": "cost",
+      "session": 2,
+      "token": "a000000000000018",
+      "start": 44359326,
+      "finish": 63502105
+    },
+    {
+      "phase": "cost",
+      "session": 3,
+      "token": "a000000000000019",
+      "start": 64878326,
+      "finish": 83981864
+    }
+  ],
+  "end": 85580392,
+  "remaining": "",
+  "files": {
+    "cost/checks1.csv": "59b3614fe66a2532d3b0fd1283f94df34e5856f1f63c7357abcca5b2ded6869b",
+    "cost/checks2.csv": "4d12fcfc3aae883970e20df4fcc1c7769c26f40cbb037cc298ca92bc3fed78df",
+    "cost/checks3.csv": "ae53003599f5ee2d8e3e4852657e85b62181dd3d4843ab065f40fff989dd59a2",
+    "cost/instrument1.txt": "c50b81a3a722c6d7dde8aab3458d54afef79068d53ca4d243558e8d88eec57d2",
+    "cost/instrument2.txt": "3163ee5c80e175899b9de2f12f366a10922c022c08bab0644e0252b70f6e8916",
+    "cost/instrument3.txt": "ea9579915524e154dc6f3faf861fc9fac3b6d93413d529876ba9c8092c110195",
+    "cost/ledger1.bin": "fc87dddeefe870b52646d7860567f04f419eb61e3ee7684680dad54c09503b06",
+    "cost/ledger2.bin": "18f3378a46139707c45e9e80c18b2457a7ae8350b655448e2313bf76e5c32d8e",
+    "cost/ledger3.bin": "fb40c06ec773eeac37dd369fe54b4a0df6b583be8ace9707a0e6d69b630725fa",
+    "cost/log1.txt": "6257a24df8dad5877c289c1e0b950d5c04e5c9e335b9953e05a8c58a1973c60f",
+    "cost/log2.txt": "229fe8c5bc6adc14e1567023eb4cc03fb2f213d3dd1e4557a4da14cfff4944e1",
+    "cost/log3.txt": "232765bdc239fa1341ab33358b95835765b7f052b879dfc61ae37a64fed94769",
+    "cost/requests1.csv": "dc9ab3d284bf8cb62b8c72d449811abcddb309069ee8bbb7aa24ee5e99be671e",
+    "cost/requests2.csv": "b2486cb171bd31dcc6d75e101354c0d28ba61328bd9e4b65183ad005f09da53e",
+    "cost/requests3.csv": "84c2d35a651b2818d2ef43939c4b4a20ea12847b0d652385a85f6580b72819d0",
+    "cost/timing1.csv": "49620a2c5b27b2f6118d82c485b11ea632b36b70c903dca4faa787d9c1cbc860",
+    "cost/timing2.csv": "d1b75b500c6624f096001678552d77bf7a9ac1b925b0f6cf938db1df9cdc4ea6",
+    "cost/timing3.csv": "af7a839d758d72aaf71611dcbc0347c55443b2a7c85134168be7108c21ad239b",
+    "manifest.json": "5fbdfe88d245e56c9ef99bdad69fe4751699d26c843f2f1fa0a4e1a5b50c9545",
+    "overlap/appops1.csv": "3b759fa501c8f52977e7ca41af6d56b9ccccbf034411fcb89cd2836003506da9",
+    "overlap/appops2.csv": "3b759fa501c8f52977e7ca41af6d56b9ccccbf034411fcb89cd2836003506da9",
+    "overlap/appops3.csv": "3b759fa501c8f52977e7ca41af6d56b9ccccbf034411fcb89cd2836003506da9",
+    "overlap/checks1.csv": "6fcc00d58adaed03457888a8172a5250ade2e791f26c0ca1bcf56bba905e544f",
+    "overlap/checks2.csv": "4c94cf667a07f700dd3e559daff720fcfe5b56c147673c362b73d57bd77bef2b",
+    "overlap/checks3.csv": "cb65fb35d8086f5647a13d760cd1919fc970d1e57ce93bc505f7a718ca717bf2",
+    "overlap/instrument1.txt": "3f1cae5c49a29bb3c9a5b59c1557284f18e9a0d80c4aafefd894e997dc156c98",
+    "overlap/instrument2.txt": "720ab78b148262596a0668085c95ceba31451663cf0c5362bb99e14c5f03acb2",
+    "overlap/instrument3.txt": "3a1ce98f47ab7444dbafd7b40274dacf571268d70c790bf76ca9de95b7848d23",
+    "overlap/log1.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "overlap/log2.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "overlap/log3.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "overlap/observers1.csv": "5e0ae435ce56276e377bf0ce3ab70a5d2b474fc22941a33ad0bf504f2d49e723",
+    "overlap/observers2.csv": "24051adb7b32a4d5f5e929f3c3d0f66393be8b1e9b1375e3b6539520e91aee34",
+    "overlap/observers3.csv": "42dcf323a5629a13a33be025c7701a0ec2400a47b7b8501300bf21a8fbaead6d",
+    "overlap/requests1.csv": "c0c4a1dd51e397edaa4da7c72989175d963e401569b715a96e3160940024ad25",
+    "overlap/requests2.csv": "77179456f69b2a1504b495f95b7c62c4cafb6930d5a256808b3b699ffe366478",
+    "overlap/requests3.csv": "adc672544a4e58a603036f48b66f72e1b74205757885159f4b4982be8317697f",
+    "overlap/timing1.csv": "6e425937f8bc4b0ba718e68258690152a8eb01a431990f2260751a1be7a311f3",
+    "overlap/timing2.csv": "9e18c841aa9f5120a5f8fa90d41cddfce6d5c53ab458a077a024021588064cd4",
+    "overlap/timing3.csv": "2c882517e93cc2e8bb2844d382ed9c72456d3d3d74edea155e9ccb428cf7b801"
+  }
+}

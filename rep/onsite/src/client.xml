@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.sec27.duet.client">
+  <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+  <uses-permission android:name="org.sec27.duet.CONTROL"/>
+  <queries><package android:name="org.sec27.duet.owner"/><provider android:authorities="org.sec27.duet.files"/></queries>
+  <application android:allowBackup="false" android:debuggable="true" android:label="SEC27 URI test client">
+    <provider android:name=".Marker" android:authorities="org.sec27.duet.results" android:exported="false"/>
+  </application>
+  <instrumentation android:name=".Run" android:targetPackage="org.sec27.duet.client"/>
+</manifest>

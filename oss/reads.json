@@ -1,0 +1,182 @@
+[
+  {
+    "device": "phone",
+    "session": 1,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "phone",
+    "session": 1,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "phone",
+    "session": 2,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "phone",
+    "session": 2,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "phone",
+    "session": 3,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "phone",
+    "session": 3,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 1,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 1,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 2,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 2,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 3,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "p11",
+    "session": 3,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 1,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 1,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 2,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 2,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 3,
+    "step": 2688,
+    "n": 1,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 1,
+    "capacity": 10000
+  },
+  {
+    "device": "virtual",
+    "session": 3,
+    "step": 500,
+    "n": 6,
+    "lines": 2689,
+    "tagged": 2688,
+    "empty": 6,
+    "capacity": 10000
+  }
+]
